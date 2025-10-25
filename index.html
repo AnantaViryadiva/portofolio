@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ananta Viryadiva — Portfolio</title>
+  <meta name="description" content="Portfolio Ananta Viryadiva — Full-Stack Developer. Pengembangan sistem web end-to-end: analisis kebutuhan, UI/UX, frontend, backend, integrasi data. Proyek: GrakGrik, ECS Construksi, Internal Web System (Rust+MongoDB), KNN Recommender, Android App.">
+  <meta name="author" content="Ananta Viryadiva">
+  <meta property="og:title" content="Ananta Viryadiva — Portfolio">
+  <meta property="og:description" content="Full-Stack • Web Systems & Applied ML. Rust • Python • JavaScript • Tailwind • MongoDB.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anantaviryadiva.github.io/portfolio/">
+  <meta property="og:image" content="https://raw.githubusercontent.com/AnantaViryadiva/portfolio/main/og-image.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%233e88ff'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Inter, Arial, sans-serif' font-size='32' fill='white'%3EAV%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { 50:'#eef6ff',100:'#d9ebff',200:'#b5d6ff',300:'#8fbfff',400:'#6aa9ff',500:'#3e88ff',600:'#2a6be6',700:'#224fb4',800:'#1d3c89',900:'#15285f' }
+          },
+          boxShadow: {
+            soft: '0 10px 30px rgba(0,0,0,.12)',
+            lift: '0 16px 40px -10px rgba(0,0,0,.18)'
+          }
+        }
+      },
+      darkMode: 'class'
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Ananta Viryadiva",
+    "jobTitle":"Full-Stack Developer",
+    "alumniOf":{"@type":"CollegeOrUniversity","name":"Universitas Multimedia Nusantara"},
+    "sameAs":[
+      "https://github.com/AnantaViryadiva",
+      "https://www.linkedin.com/in/ananta-viryadiva/"
+    ],
+    "email":"mailto:anantaviryadiva26@gmail.com",
+    "url":"https://anantaviryadiva.github.io/portfolio/"
+  }
+  </script>
+</head>
+<body class="bg-gradient-to-b from-slate-50 to-white dark:from-slate-950 dark:to-slate-900 text-slate-900 dark:text-slate-100">
+  <header class="header sticky top-0 z-40 border-b border-slate-200/60 dark:border-slate-700/60 bg-white/70 dark:bg-slate-900/60 glass">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 font-bold reveal">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 text-white shadow-soft">AV</span>
+        <span class="tracking-tight">Ananta Viryadiva</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#summary" class="nav-link hover:text-brand-600">Ringkasan</a>
+        <a href="#projects" class="nav-link hover:text-brand-600">Proyek</a>
+        <a href="#skills" class="nav-link hover:text-brand-600">Keahlian</a>
+        <a href="#experience" class="nav-link hover:text-brand-600">Pengalaman</a>
+        <a href="#education" class="nav-link hover:text-brand-600">Pendidikan</a>
+        <a href="#cert" class="nav-link hover:text-brand-600">Sertifikasi</a>
+        <a href="#contact" class="nav-link hover:text-brand-600">Kontak</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="#contact" class="hidden sm:inline-flex px-3 py-1.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white text-sm shadow-soft reveal delay-1">Hubungi</a>
+        <button id="themeBtn" class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 reveal delay-2" aria-label="Ganti tema">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="summary" class="relative overflow-hidden">
+    <div class="pointer-events-none absolute inset-0 -z-10">
+      <div class="h-[420px] bg-gradient-to-br from-brand-100/70 via-emerald-100/40 to-transparent dark:from-brand-900/30 dark:via-emerald-900/20"></div>
+      <div class="absolute -top-12 -right-16 w-[420px] h-[420px] rounded-full bg-brand-200/70 dark:bg-brand-800/40 blob"></div>
+      <div class="absolute -bottom-10 -left-10 w-[340px] h-[340px] rounded-full bg-emerald-200/70 dark:bg-emerald-900/40 blob-2"></div>
+    </div>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid items-center gap-8 lg:grid-cols-12">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 rounded-full border border-slate-200/70 dark:border-slate-700/70 bg-white/70 dark:bg-slate-900/40 px-3 py-1 text-xs text-slate-600 dark:text-slate-300 shadow-soft reveal">
+            <span class="h-1.5 w-1.5 rounded-full bg-brand-600"></span> Full-Stack • Web Systems
+          </div>
+          <h1 class="mt-3 text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight reveal delay-1">
+            Ananta Viryadiva
+          </h1>
+          <p class="mt-4 text-slate-600 dark:text-slate-300 max-w-2xl reveal delay-2">
+            Full-Stack Developer dengan fokus pada aplikasi web internal end-to-end: analisis kebutuhan, perancangan UI/UX, implementasi frontend–backend, hingga integrasi data. Saya mengutamakan solusi yang efisien, stabil, dan mudah dipelihara, dengan perhatian pada pengalaman pengguna yang mulus.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3 reveal delay-3">
+            <a href="https://drive.google.com/file/d/18aWRGSkPEksY9PPxsz1rCv6NliPMWmzS/view?usp=sharing" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white shadow-soft transition will-change-transform active:scale-[.98]">
+              <svg viewBox="0 0 24 24" class="w-5 h-5" aria-hidden="true"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16c0 1.1.9 2 2 2h12a2 2 0 0 0 2-2V8zm1 7h5l-5-5zM8 13h8v2H8zm0 4h8v2H8zm0-8h5v2H8z"/></svg>
+              Lihat Portofolio (PDF)
+            </a>
+            <a href="https://github.com/AnantaViryadiva" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/ananta-viryadiva/" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+              LinkedIn
+            </a>
+          </div>
+          <div class="mt-6 flex flex-wrap items-center gap-2 reveal delay-4">
+            <span class="px-3 py-1 rounded-full bg-white/80 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-700/70 text-xs shadow-soft">UMN ’25</span>
+            <span class="px-3 py-1 rounded-full bg-white/80 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-700/70 text-xs shadow-soft">GPA 3.13</span>
+            <span class="px-3 py-1 rounded-full bg-white/80 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-700/70 text-xs shadow-soft">Open to Work</span>
+          </div>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="relative group reveal">
+            <div class="absolute -inset-[2px] rounded-[28px] bg-gradient-to-br from-brand-300/70 via-emerald-300/60 to-brand-500/60 blur-[6px] opacity-60 group-hover:opacity-90 transition"></div>
+            <div class="relative rounded-[26px] border border-slate-200/70 dark:border-slate-700/70 bg-white/70 dark:bg-slate-900/60 p-6 shadow-soft">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 to-emerald-500 text-white font-bold shadow-soft">AV</span>
+                <div>
+                  <h2 class="text-lg font-semibold">Profil Singkat</h2>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">Pendekatan kerja</p>
+                </div>
+              </div>
+              <p class="mt-4 text-sm leading-relaxed text-slate-700 dark:text-slate-200">
+                Saya terbiasa membangun sistem dari awal—memetakan kebutuhan, merancang arsitektur, hingga implementasi dan optimasi performa.
+                Prinsip saya sederhana: kode harus fungsional, mudah dirawat, dan menyenangkan untuk dikembangkan bersama.
+                Saya mengandalkan kolaborasi, demo berkala, serta dokumentasi ringkas agar setiap rilis menjawab kebutuhan nyata pengguna.
+              </p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs">Clean code</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs">Performance-first</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs">Maintainable</span>
+              </div>
+            </div>
+            <svg class="absolute -bottom-8 -left-10 w-40 h-40 text-emerald-200/70 dark:text-emerald-900/40" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path fill="currentColor" d="M39.3,-52.4C53.4,-46.8,69.6,-39.1,73.7,-27.3C77.9,-15.6,70.1,0.2,62.2,13.9C54.2,27.6,46,39.2,35.1,49.5C24.1,59.8,12,68.7,-2.2,71.9C-16.4,75.1,-32.9,72.5,-44.1,63.1C-55.2,53.8,-61,37.7,-63.6,22C-66.2,6.4,-65.7,-8.9,-60.9,-22.3C-56.1,-35.6,-47,-46.9,-35.7,-53.3C-24.4,-59.7,-12.2,-61.2,-0.1,-61.1C12,-60.9,24.1,-59,39.3,-52.4Z" transform="translate(100 100)" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-4">
+        <h2 class="text-2xl sm:text-3xl font-extrabold reveal">Proyek Terpilih</h2>
+        <span class="text-sm text-slate-500 reveal delay-1">Ringkas, konsisten, dan relevan</span>
+      </div>
+      <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="rounded-2xl border border-slate-200 dark:border-slate-700 p-5 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal">
+          <span class="inline-flex mb-2 px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-100 text-slate-800 dark:bg-slate-800 dark:text-slate-100">
+            HTML • CSS • JS (vanilla) • i18n
+          </span>
+          <h3 class="text-lg font-bold">GrakGrik — Landing Site</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+            Landing responsif untuk akuisisi awal. Design tokens (CSS Variables), i18n EN/ID, demo interaksi swipe (Pointer Events), serta formulir newsletter dengan penyimpanan lokal dan ekspor CSV.
+          </p>
+          <div class="mt-4 flex items-center gap-3 text-sm">
+            <a href="https://www.grakgrik.com/" target="_blank" class="underline">Lihat situs</a>
+          </div>
+        </article>
+        <article class="rounded-2xl border border-slate-200 dark:border-slate-700 p-5 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal delay-1">
+          <span class="inline-flex mb-2 px-2.5 py-0.5 rounded-full text-xs font-medium bg-brand-100 text-brand-800 dark:bg-brand-900/35 dark:text-brand-100">
+            Web • Tailwind • MySQL
+          </span>
+          <h3 class="text-lg font-bold">PT ECS Construksi — Company Profile</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+            Situs profil perusahaan untuk tender dan inbound leads. Komponen UI modular berbasis Tailwind, optimasi performa, serta alur kontak langsung ke WhatsApp dan formulir.
+          </p>
+          <div class="mt-4 flex items-center gap-3 text-sm">
+            <a href="https://ecsconstruksi.com/" target="_blank" class="underline">Lihat situs</a>
+          </div>
+        </article>
+        <article class="rounded-2xl border border-slate-200 dark:border-slate-700 p-5 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal delay-2">
+          <span class="inline-flex mb-2 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800 dark:bg-emerald-900/35 dark:text-emerald-100">
+            Rust • MongoDB • Web
+          </span>
+          <h3 class="text-lg font-bold">Internal Web System — PT Surya TOTO</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+            Aplikasi internal untuk penjadwalan/kalibrasi dan pelaporan. Backend Rust + MongoDB, UI ringkas untuk pengguna senior, pengingat otomatis, dashboard status, dan audit trail.
+          </p>
+          <div class="mt-4 text-sm text-slate-500">
+            Repositori internal (non-publik)
+          </div>
+        </article>
+        <article class="rounded-2xl border border-slate-200 dark:border-slate-700 p-5 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal">
+          <span class="inline-flex mb-2 px-2.5 py-0.5 rounded-full text-xs font-medium bg-fuchsia-100 text-fuchsia-800 dark:bg-fuchsia-900/35 dark:text-fuchsia-100">
+            Python • scikit-learn • Pandas
+          </span>
+          <h3 class="text-lg font-bold">KNN Fishing-Gear Recommender</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+            Model rekomendasi kombinasi alat pancing berbasis KNN. Pipeline data ~3 juta kombinasi, encoding & scaling, dan servis inferensi untuk integrasi web.
+          </p>
+          <div class="mt-4 text-sm text-slate-500">
+            Repo/Demo atas permintaan
+          </div>
+        </article>
+        <article class="rounded-2xl border border-slate-200 dark:border-slate-700 p-5 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal delay-1">
+          <span class="inline-flex mb-2 px-2.5 py-0.5 rounded-full text-xs font-medium bg-orange-100 text-orange-800 dark:bg-orange-900/35 dark:text-orange-100">
+            Android • Kotlin
+          </span>
+          <h3 class="text-lg font-bold">Aplikasi Peminjaman Perpustakaan</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">
+            Peminjaman berbasis pemindaian barcode. Arsitektur MVVM, Room, autentikasi token, serta indikator status pinjam/keterlambatan real-time.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="py-12 bg-slate-50/60 dark:bg-slate-950/30">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-extrabold reveal">Keahlian</h2>
+      <p class="mt-2 text-slate-600 dark:text-slate-300 reveal delay-1">Stack inti dan kompetensi pendukung.</p>
+      <div class="mt-6 grid gap-3 grid-auto-fit reveal delay-2">
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">HTML</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">CSS / Tailwind</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">JavaScript (Vanilla)</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">Rust</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">Python</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">PHP / Laravel</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">React</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">Ionic</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">MySQL / SQL</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">MongoDB</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">Git & GitHub</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">Figma</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">CSS Variables</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">i18n (EN/ID)</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">Aksesibilitas (ARIA)</span>
+          <span class="px-3 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm">Responsive Layout</span>
+        </div>
+      </div>
+      <div class="mt-6 reveal delay-3">
+        <h3 class="font-semibold">Bahasa</h3>
+        <p class="text-slate-600 dark:text-slate-300 mt-1">Bahasa Indonesia (aktif), Inggris (aktif).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-extrabold reveal">Pengalaman</h2>
+      <div class="mt-6 grid gap-6 md:grid-cols-2">
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal">
+          <h3 class="font-bold">Full-Stack Developer — PT ECS Construksi Indonesia</h3>
+          <p class="text-sm text-slate-500">Mar 2025 — Sep 2025</p>
+          <ul class="mt-2 list-disc pl-5 text-slate-600 dark:text-slate-300 space-y-1.5">
+            <li>Mengembangkan aplikasi web internal (HTML, CSS, JavaScript, Tailwind, MySQL) dengan antarmuka responsif, intuitif, dan mudah dirawat.</li>
+            <li>Kolaborasi langsung dengan stakeholder untuk mendefinisikan kebutuhan, ruang lingkup, dan iterasi rilis.</li>
+            <li>Implementasi end-to-end: frontend, backend, desain basis data, dan integrasi data.</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal delay-1">
+          <h3 class="font-bold">Full-Stack Developer (Intern) — PT Surya TOTO Indonesia Tbk</h3>
+          <p class="text-sm text-slate-500">Aug 2024 — Dec 2024</p>
+          <ul class="mt-2 list-disc pl-5 text-slate-600 dark:text-slate-300 space-y-1.5">
+            <li>Sistem penjadwalan & pelacakan kalibrasi peralatan produksi, sinkronisasi data, dan pengingat otomatis.</li>
+            <li>Frontend (HTML, CSS, JavaScript) dan backend Rust untuk API & task scheduling; integrasi MongoDB.</li>
+            <li>Fitur: manajemen aset & sertifikat, dashboard status, role-based access, audit trail.</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal">
+          <h3 class="font-bold">Freelance — Full-Stack Developer</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">
+            Proyek skala kecil end-to-end: definisi kebutuhan, perancangan UI/UX, implementasi, pengujian dasar, dan deployment (DNS, SSL, caching).
+          </p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal delay-1">
+          <h3 class="font-bold">IT Support Intern — CV. Mandiri Komputer</h3>
+          <p class="text-sm text-slate-500">Mar 2020 — Jun 2020</p>
+          <ul class="mt-2 list-disc pl-5 text-slate-600 dark:text-slate-300 space-y-1.5">
+            <li>Diagnosa & perbaikan PC; instalasi OS/driver/BIOS; perakitan dan burn-in test.</li>
+            <li>Instalasi jaringan (terminasi RJ-45, pengalamatan IP, file/printer sharing) dan dukungan pengguna harian.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="py-12 bg-slate-50/60 dark:bg-slate-950/30">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-extrabold reveal">Pendidikan</h2>
+      <div class="mt-6 grid gap-6 md:grid-cols-2">
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal">
+          <h3 class="font-bold">Universitas Multimedia Nusantara — S1 Informatika</h3>
+          <p class="text-slate-600 dark:text-slate-300">Lulus 2025 • GPA 3.13</p>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">
+            Skripsi: Implementasi K-Nearest Neighbors untuk rekomendasi kombinasi alat pancing berdasarkan lokasi, anggaran, dan target berat ikan (Python, scikit-learn).
+          </p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal delay-1">
+          <h3 class="font-bold">SMK Buddhi</h3>
+          <p class="text-slate-600 dark:text-slate-300">2018 — 2021 • Dasar desain grafis & produksi konten digital.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cert" class="py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-extrabold reveal">Sertifikasi</h2>
+      <div class="mt-6 grid gap-6 md:grid-cols-2">
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal">
+          <h3 class="font-bold">Information Technology Specialist — Software Development</h3>
+          <p class="text-slate-600 dark:text-slate-300">
+            Certiport / Pearson VUE / CertNexus — Berlaku Jul 2025 — Jul 2030.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 bg-white/70 dark:bg-slate-900/50 shadow-soft card-press reveal delay-1">
+          <h3 class="font-bold">TOEIC</h3>
+          <p class="text-slate-600 dark:text-slate-300">
+            ETS — Berlaku Agu 2025 — Agu 2027.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-12 bg-slate-50/60 dark:bg-slate-950/30">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl border border-slate-200 dark:border-slate-700 p-6 sm:p-8 bg-white/70 dark:bg-slate-900/50 shadow-soft reveal">
+        <div class="md:flex items-start justify-between gap-8">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold">Kontak</h2>
+            <p class="mt-2 text-slate-600 dark:text-slate-300">Terbuka untuk kerja penuh waktu, kontrak, maupun hybrid.</p>
+            <ul class="mt-4 space-y-2 text-slate-700 dark:text-slate-200">
+              <li>Email: <a class="underline" href="mailto:anantaviryadiva26@gmail.com">anantaviryadiva26@gmail.com</a></li>
+              <li>WhatsApp: <a class="underline" target="_blank" href="https://wa.me/6281280464845">+62 812-8046-4845</a></li>
+              <li>GitHub: <a class="underline" target="_blank" href="https://github.com/AnantaViryadiva">github.com/AnantaViryadiva</a></li>
+              <li>LinkedIn: <a class="underline" target="_blank" href="https://www.linkedin.com/in/ananta-viryadiva/">linkedin.com/in/ananta-viryadiva</a></li>
+            </ul>
+          </div>
+          <form class="mt-6 md:mt-0 w-full max-w-md space-y-3" action="https://formsubmit.co/anantaviryadiva26@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Portfolio Contact — Ananta Viryadiva">
+            <input type="hidden" name="_captcha" value="false">
+            <div>
+              <label class="block text-sm mb-1">Nama</label>
+              <input name="name" required class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white/70 dark:bg-slate-900/50 focus:outline-none focus:ring-4 focus:ring-brand-500/20" placeholder="Nama lengkap">
+            </div>
+            <div>
+              <label class="block text-sm mb-1">Email</label>
+              <input name="email" type="email" required class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white/70 dark:bg-slate-900/50 focus:outline-none focus:ring-4 focus:ring-brand-500/20" placeholder="email@domain.com">
+            </div>
+            <div>
+              <label class="block text-sm mb-1">Pesan</label>
+              <textarea name="message" rows="4" required class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white/70 dark:bg-slate-900/50 focus:outline-none focus:ring-4 focus:ring-brand-500/20" placeholder="Tujuan dan konteks singkat"></textarea>
+            </div>
+            <button class="w-full px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white shadow-soft active:scale-[.99] transition">Kirim</button>
+          </form>
+        </div>
+      </div>
+      <p class="mt-4 text-xs text-slate-500 reveal delay-1">Data karier, pendidikan, dan sertifikasi di halaman ini diselaraskan dengan CV terbaru.</p>
+    </div>
+  </section>
+
+  <footer class="py-8 text-center text-slate-500">
+    © <span id="y"></span> Ananta Viryadiva — Dibuat dengan Tailwind CSS.
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
+</html>

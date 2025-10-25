@@ -1,0 +1,61 @@
+html, body {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+.glass {
+  backdrop-filter: blur(8px);
+  background: color-mix(in oklab, white 78%, transparent);
+}
+.dark .glass {
+  background: color-mix(in oklab, #0b1020 78%, transparent);
+}
+.grid-auto-fit {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(18px) scale(.98);
+  transition: opacity .6s ease, transform .6s cubic-bezier(.22,.61,.36,1);
+}
+.reveal.show { opacity: 1; transform: translateY(0) scale(1); }
+.reveal.delay-1 { transition-delay: .06s; }
+.reveal.delay-2 { transition-delay: .12s; }
+.reveal.delay-3 { transition-delay: .18s; }
+.reveal.delay-4 { transition-delay: .24s; }
+.card-press {
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.card-press:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--tw-shadow), 0 18px 44px -18px rgba(0,0,0,.25);
+}
+header.header {
+  transition: box-shadow .25s ease, background-color .25s ease, border-color .25s ease;
+}
+header.header.scrolled {
+  box-shadow: 0 6px 24px rgba(2,6,23,.08);
+  background: color-mix(in oklab, white 92%, transparent);
+}
+.dark header.header.scrolled {
+  background: color-mix(in oklab, #0b1020 92%, transparent);
+}
+.nav-link { position: relative; }
+.nav-link::after {
+  content:"";
+  position:absolute; left:0; right:0; bottom:-6px; height:2px;
+  background: currentColor; transform: scaleX(0); transform-origin: left;
+  transition: transform .22s ease; opacity:.65;
+}
+.nav-link:hover::after { transform: scaleX(1); }
+.blob { filter: blur(12px); opacity:.35; animation: float 12s ease-in-out infinite; }
+.blob-2 { animation-duration: 16s; animation-delay: -4s; opacity:.28; }
+@keyframes float {
+  0%   { transform: translateY(0) translateX(0) scale(1); }
+  50%  { transform: translateY(-12px) translateX(6px) scale(1.02); }
+  100% { transform: translateY(0) translateX(0) scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .blob, .blob-2 { animation: none !important; }
+  .card-press { transition: border-color .15s ease; }
+}
+[id] { scroll-margin-top: 88px; }
